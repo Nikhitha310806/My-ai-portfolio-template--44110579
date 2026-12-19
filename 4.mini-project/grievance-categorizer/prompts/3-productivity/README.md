@@ -79,9 +79,17 @@ Thank you for your time and guidance.
 
 Yours sincerely,
 
+
 𝗣. 𝗡𝗶𝗸𝗵𝗶𝘁𝗵𝗮
+
 Reg. No.: 4410579
+
 B.E. Computer Science and Engineering
+
 Sathyabama Institute of Science and Technology, Chennai
+
 Batch: TIO5
+
 Phone: +91 7095456516
+
+Email: nikhithanaidu597@gmail.com
